@@ -1,0 +1,27 @@
+{
+  "name": "mountain-guardian",
+  "version": "1.0.0",
+  "description": "Offline-first mountain tourism safety and navigation PWA",
+  "type": "module",
+  "scripts": {
+    "build:map": "node scripts/buildMapTiles.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "idb": "^8.0.4",
+    "maplibre-gl": "^6.20.0",
+    "pmtiles": "^4.5.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "geojson-vt": "^5.0.4",
+    "vite": "^5.4.21",
+    "vite-plugin-pwa": "^0.21.2",
+    "vt-pbf": "^3.1.3"
+  }
+}
